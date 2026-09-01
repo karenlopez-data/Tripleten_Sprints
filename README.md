@@ -1,7 +1,4 @@
-# Tripleten_Sprints
-Proyectos realizados al final de cada sprint en el bootcamp de Data Analyst
-
-# Sprint7-telecom-analysis
+# S7-telecom-analysis
 
 Objetivo del proyecto: 
 Entender cómo los clientes usan realmente los servicios móviles (llamadas y mensajes).
@@ -18,4 +15,4 @@ Etapas del análisis realizadas:
 -Outliers y comportamientos atípicos
 -Insights comerciales
 
-Acceso al notebook en el enlace a google colab
+Acceso al notebook en el enlace a google colab: https://colab.research.google.com/drive/1NKg8V--ENU8lVgraP3HJE5KP7FtImeT6?usp=sharing
